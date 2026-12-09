@@ -1003,5 +1003,10 @@
     "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
     "processed_at": "2026-12-08T09:37:52.010720",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+    "processed_at": "2026-12-09T09:19:30.867370",
+    "status": "published"
   }
 ]
