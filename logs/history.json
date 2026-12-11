@@ -1013,5 +1013,20 @@
     "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
     "processed_at": "2026-12-10T12:44:47.586218",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+    "processed_at": "2026-12-11T13:25:39.342680",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
+    "processed_at": "2026-12-11T13:25:39.342693",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+    "processed_at": "2026-12-11T13:25:45.699964",
+    "status": "published"
   }
 ]
