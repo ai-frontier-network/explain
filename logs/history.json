@@ -1088,5 +1088,15 @@
     "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
     "processed_at": "2026-12-21T03:46:41.401058",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+    "processed_at": "2026-12-22T05:20:48.713690",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+    "processed_at": "2026-12-22T05:20:55.103198",
+    "status": "published"
   }
 ]
