@@ -1103,5 +1103,15 @@
     "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
     "processed_at": "2026-12-23T04:37:25.047207",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+    "processed_at": "2026-12-24T04:42:32.055005",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+    "processed_at": "2026-12-24T04:42:35.923892",
+    "status": "published"
   }
 ]
