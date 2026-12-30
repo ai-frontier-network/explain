@@ -1138,5 +1138,10 @@
     "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
     "processed_at": "2026-12-29T05:45:28.349898",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+    "processed_at": "2026-12-30T04:45:34.573419",
+    "status": "published"
   }
 ]
